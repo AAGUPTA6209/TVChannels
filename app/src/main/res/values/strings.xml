@@ -1,3 +1,10 @@
 <resources>
-    <string name="app_name">TVChannels</string>
+    <string name="app_name">TV Channels</string>
+    <string name="channel_input_hint">Enter Channel Number</string>
+    <string name="no_channel_selected">Select a channel to start watching</string>
+    <string name="current_channel">Current Channel</string>
+    <string name="previous_channel">Previous</string>
+    <string name="next_channel">Next</string>
+    <string name="clear_input">Clear</string>
+    <string name="go_to_channel">Go</string>
 </resources>
